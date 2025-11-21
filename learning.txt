@@ -2,3 +2,4 @@
 learning branches
 learning branches- regular merge 
 learning branches -hello world commit2 in branch 
+learning branches -hello world fast foward-1 
